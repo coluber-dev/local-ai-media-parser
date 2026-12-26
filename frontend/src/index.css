@@ -1,0 +1,96 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0b0f17; color: #e5e7eb; min-height: 100vh; }
+.container { max-width: 1480px; margin: 0 auto; padding: 24px; }
+
+.header {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 18px; padding-bottom: 16px; border-bottom: 1px solid #1f2937;
+  gap: 16px; flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand h1 { font-size: 22px; font-weight: 700; color: #f9fafb; }
+.subtitle { font-size: 13px; color: #9ca3af; margin-top: 2px; }
+
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 9px; border-radius: 999px; font-size: 12px; font-weight: 600;
+}
+.badge-green { background: #064e3b; color: #6ee7b7; }
+.badge-blue { background: #1e3a8a; color: #93c5fd; }
+.badge-red { background: #7f1d1d; color: #fca5a5; }
+.badge-amber { background: #78350f; color: #fcd34d; }
+.badge-slate { background: #1f2937; color: #cbd5e1; }
+.badge-purple { background: #4c1d95; color: #d8b4fe; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #2563eb; color: white; border: none; padding: 9px 15px;
+  border-radius: 8px; font-weight: 600; cursor: pointer; transition: background .15s;
+}
+.btn:hover { background: #1d4ed8; }
+.btn:disabled { background: #374151; cursor: not-allowed; opacity: .7; }
+.btn-ghost {
+  background: transparent; color: #93c5fd; border: 1px solid #1e3a8a;
+  padding: 4px 9px; border-radius: 6px; font-size: 12px; cursor: pointer; text-decoration: none;
+}
+
+.stats-strip {
+  display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px;
+  background: #111827; border: 1px solid #1f2937; border-radius: 10px; padding: 10px 14px;
+  font-size: 12px; color: #cbd5e1; align-items: center;
+}
+
+.grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; }
+@media (max-width: 1100px) { .grid { grid-template-columns: 1fr; } }
+
+.card {
+  background: #111827; border: 1px solid #1f2937;
+  border-radius: 12px; padding: 16px; margin-bottom: 16px;
+}
+.card h2 {
+  font-size: 15px; margin-bottom: 12px; color: #f3f4f6;
+  display: flex; align-items: center; gap: 8px; justify-content: space-between;
+}
+.news-meta {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin-bottom: 8px; font-size: 12px; color: #9ca3af;
+}
+.news-title { font-size: 16px; font-weight: 600; color: #f9fafb; margin-bottom: 8px; line-height: 1.4; }
+.news-summary { font-size: 14px; color: #d1d5db; margin-bottom: 10px; line-height: 1.5; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+
+.json-box {
+  background: #030712; border: 1px solid #1f2937; border-radius: 8px; padding: 12px;
+  font-family: monospace; font-size: 12px; color: #93c5fd;
+  overflow-x: auto; white-space: pre-wrap; max-height: 260px; margin-top: 8px;
+}
+.ticker-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.ticker-btn {
+  background: #1f2937; color: #e5e7eb; border: 1px solid #374151;
+  padding: 6px 12px; border-radius: 8px; font-weight: 600; font-size: 13px; cursor: pointer;
+}
+.ticker-btn.active { background: #2563eb; border-color: #3b82f6; color: white; }
+
+.source-row { display: flex; gap: 6px; margin-bottom: 14px; align-items: center; font-size: 12px; color: #9ca3af; }
+.source-btn {
+  background: #111827; color: #9ca3af; border: 1px solid #374151;
+  padding: 4px 10px; border-radius: 6px; font-size: 12px; cursor: pointer;
+}
+.source-btn.active { background: #065f46; border-color: #10b981; color: #a7f3d0; font-weight: 600; }
+
+.fund-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px; margin-bottom: 12px;
+}
+.fund-cell {
+  background: #0f172a; border: 1px solid #1f2937; border-radius: 8px; padding: 10px;
+}
+.fund-label { font-size: 11px; color: #9ca3af; margin-bottom: 4px; }
+.fund-value { font-size: 15px; font-weight: 700; color: #f9fafb; }
+.pos { color: #34d399; }
+.neg { color: #f87171; }
+.muted { color: #9ca3af; font-size: 13px; }

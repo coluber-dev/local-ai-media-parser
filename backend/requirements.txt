@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+ollama
+pydantic
+feedparser
+httpx
+beautifulsoup4
+python-dotenv
+truststore
+pytest
